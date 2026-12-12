@@ -24,6 +24,14 @@ A practical manual covering Ubuntu Server setup and administration. The material
 
 The manual is provided as a PowerPoint presentation. It contains 226 slides and is written in European Portuguese (PT-PT).
 
+## Project Structure
+
+```text
+ubuntu-server-manual/
+├── Manual-Ubuntu-Server.pptx
+└── README.md
+```
+
 ## Skills Demonstrated
 
 - Linux server administration
