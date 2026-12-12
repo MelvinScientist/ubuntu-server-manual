@@ -1,4 +1,3 @@
-Warning: fsr was declared with const; use let for reassignable variables.
 # Ubuntu Server Administration Manual
 
 ![Linux](https://img.shields.io/badge/Linux-7B1113?style=for-the-badge&logo=linux&logoColor=white)
