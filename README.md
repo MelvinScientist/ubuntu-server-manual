@@ -1,27 +1,53 @@
 # Ubuntu Server Administration Manual
 
-![Linux](https://img.shields.io/badge/Linux-7B1113?style=for-the-badge&logo=linux&logoColor=white)
-![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-C62828?style=for-the-badge&logo=ubuntu&logoColor=white)
-![System Administration](https://img.shields.io/badge/System_Administration-7B1113?style=for-the-badge)
-![Networking](https://img.shields.io/badge/Networking-C62828?style=for-the-badge)
-![Academic Project](https://img.shields.io/badge/Academic_Project-7B1113?style=for-the-badge)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-System_Administration-660000?style=for-the-badge&logo=linux&logoColor=white)
+![Documentation](https://img.shields.io/badge/Documentation-PT--PT-8B0000?style=for-the-badge)
+![Status](https://img.shields.io/badge/Project-Academic-B22222?style=for-the-badge)
+
+A practical guide to **Ubuntu Server administration**, bringing together command-line procedures, configuration instructions and step-by-step examples for common Linux system administration tasks.
+
+---
 
 ## Project Overview
 
-A practical manual covering Ubuntu Server setup and administration. The material brings together command-line procedures and guided examples for common system administration tasks.
+The **Ubuntu Server Administration Manual** is a technical learning resource focused on the setup, configuration and management of Ubuntu Server environments.
+
+The manual provides practical guidance for essential administrative operations, covering user and permission management, storage, networking and web services.
+
+Its content is organised around command-line procedures and guided examples, making it a reference for understanding and performing common server administration tasks.
 
 ## Topics Covered
 
-- User, group and file permission management
-- Access Control Lists (ACLs)
-- Storage and disk administration
-- Network and service configuration
-- Apache web server and PHP virtual hosts
-- Terminal commands with step-by-step examples
+The manual explores several core areas of Ubuntu Server administration:
+
+### User and Permission Management
+- User and group administration.
+- File and directory permission management.
+- Access Control Lists (ACLs).
+
+### Storage Administration
+- Disk and storage management.
+- Storage administration procedures.
+
+### Network and Service Configuration
+- Network configuration.
+- Service configuration and management.
+
+### Web Server Configuration
+- Apache web server administration.
+- PHP virtual host configuration.
+
+### Command-Line Operations
+- Essential terminal commands.
+- Step-by-step command examples.
+- Practical system administration procedures.
 
 ## Documentation
 
-The manual is provided as a PowerPoint presentation. It contains 226 slides and is written in European Portuguese (PT-PT).
+The main project resource is a PowerPoint presentation containing **226 slides**, written in **European Portuguese (PT-PT)**.
+
+It serves as a practical reference for the topics and procedures covered throughout the manual.
 
 ## Project Structure
 
@@ -34,14 +60,17 @@ ubuntu-server-manual/
 ## Skills Demonstrated
 
 - Linux server administration
+- Ubuntu Server configuration
 - Command-line operations
-- User and permission management
-- Storage administration
-- Web service configuration
-- Technical instruction and documentation
+- User and group management
+- File permissions and Access Control Lists
+- Storage and disk administration
+- Network and service configuration
+- Apache and PHP virtual host configuration
+- Technical documentation and instruction
 
 ## Author
 
-- Melvin Pires
+**Melvin Pires**
 
 Academic Project — IPLUSO
